@@ -1,8 +1,8 @@
-****Mantis Ruby
+**Mantis Ruby**
 
 A gem to pull and push bugs into mantis.
 
-****Please use version 0.1.2 
+**Please use version 0.1.2 **
 
 How to install
 
